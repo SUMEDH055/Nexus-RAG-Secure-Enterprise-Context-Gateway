@@ -1,0 +1,14 @@
+ENTERPRISE OBSERVABILITY STANDARD
+
+Document ID: OBS-2026-008
+Status: APPROVED
+
+Application Monitoring
+
+All enterprise applications must publish telemetry to Azure Monitor.
+
+Application Insights is mandatory.
+Distributed tracing must be enabled.
+Critical business transactions require custom metrics.
+Log retention period is 365 days.
+Alerts must be configured for Severity 0 and Severity 1 incidents.

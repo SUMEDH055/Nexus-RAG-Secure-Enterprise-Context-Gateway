@@ -1,0 +1,21 @@
+# --- Core Model Context Protocol (MCP) ---
+# FastMCP automatically converts Python functions into valid LLM tools and handles schemas
+mcp[cli]
+
+# --- LangChain & RAG Framework ---
+# Industry-standard orchestration framework to manage data loading and context splitting
+langchain-community
+langchain-text-splitters
+
+# --- Vector Database ---
+# Local, high-performance vector database used to store and query document embeddings
+chromadb
+
+# --- Embedding & ML Models ---
+# Downloads and runs open-source embedding models (like all-MiniLM-L6-v2) 100% locally
+sentence-transformers
+
+# --- Asynchronous & Networking Utilities ---
+# FastMCP relies on modern async transport layers for lightning-fast standard I/O communication
+anyio
+httpx

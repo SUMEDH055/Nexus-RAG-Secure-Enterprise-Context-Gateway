@@ -1,0 +1,14 @@
+ENTERPRISE ARCHITECTURE STANDARD: EVENT DRIVEN SYSTEMS
+
+Document ID: EA-2026-018
+Status: APPROVED
+
+Event Processing Architecture
+
+Microservices must communicate asynchronously whenever possible.
+
+Azure Service Bus Topics are preferred over queues for fan-out scenarios.
+Dead Letter Queues must be enabled.
+Message retry count must not exceed 5.
+Event payloads must be versioned.
+Messages larger than 256 KB must be stored in Blob Storage with reference links.

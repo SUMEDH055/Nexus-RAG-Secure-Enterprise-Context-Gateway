@@ -1,0 +1,9 @@
+[ENTERPRISE SECURITY STANDARD: IDENTITY AND ACCESS]
+Document ID: SEC-2026-099
+Status: APPROVED
+
+1. Microsoft Entra ID Authentication:
+All internal APIs and applications developed within the enterprise must authenticate using Microsoft Entra ID (formerly Azure Active Directory). 
+- Interactive user applications must enforce Multi-Factor Authentication (MFA) and utilize OAuth 2.0 Authorization Code Flow with PKCE.
+- Daemon services, background workers, and automated pipelines must use Managed Identities (System-assigned or User-assigned) to access Azure resources instead of hardcoded connection strings or client secrets.
+- Service Principals are permitted only when Managed Identities are unavailable, and their certificates must rotate every 90 days.

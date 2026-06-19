@@ -1,0 +1,14 @@
+ENTERPRISE SECURITY STANDARD: KEY VAULT
+
+Document ID: SEC-2026-105
+Status: APPROVED
+
+Azure Key Vault Usage
+
+Secrets must never be stored in source code repositories.
+
+All secrets must be stored in Azure Key Vault.
+Key Vault access must be controlled using RBAC.
+Secret expiration dates are mandatory.
+Certificates must be renewed 30 days before expiration.
+Applications should retrieve secrets using Managed Identity authentication.

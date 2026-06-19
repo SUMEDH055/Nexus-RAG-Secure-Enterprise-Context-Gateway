@@ -1,0 +1,14 @@
+ENTERPRISE NETWORKING STANDARD
+
+Document ID: NET-2026-031
+Status: APPROVED
+
+Virtual Network Design
+
+All Azure Virtual Networks must follow enterprise network segmentation guidelines.
+
+Production and non-production environments must reside in separate VNets.
+Network Security Groups (NSGs) are mandatory.
+Public IP addresses require architecture review approval.
+Hub-and-Spoke topology is the preferred network architecture.
+Azure Firewall must inspect outbound internet traffic.

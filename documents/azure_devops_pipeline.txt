@@ -1,0 +1,14 @@
+ENTERPRISE DEVOPS STANDARD: CI/CD PIPELINES
+
+Document ID: DEVOPS-2026-011
+Status: APPROVED
+
+Azure DevOps Pipeline Requirements
+
+All production deployments must be executed through approved Azure DevOps YAML pipelines.
+
+Direct deployments from developer workstations are prohibited.
+Every pull request must pass automated security scanning.
+Branch protection policies must require at least two reviewers.
+Infrastructure deployments must use Terraform with remote state storage.
+Production releases require approval from the Cloud Operations Team.

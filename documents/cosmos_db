@@ -1,0 +1,14 @@
+ENTERPRISE DATA PLATFORM STANDARD: COSMOS DB
+
+Document ID: DATA-2026-022
+Status: APPROVED
+
+Cosmos DB Partitioning Strategy
+
+All Cosmos DB containers must implement a partition key strategy before production deployment.
+
+User profile data should use /userId.
+E-commerce orders should use /customerId.
+IoT telemetry should use /deviceId.
+Cross-partition queries are discouraged due to RU consumption.
+Autoscale throughput is mandatory for workloads exceeding 10 million requests per month.

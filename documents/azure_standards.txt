@@ -1,0 +1,12 @@
+[ENTERPRISE ARCHITECTURE STANDARD: AZURE CLOUD IMPLEMENTATION]
+Document ID: EA-2026-004
+Status: APPROVED
+
+1. Azure Service Bus Topic & Subscription Routing:
+To optimize message delivery and avoid processing overhead across microservices, all Azure Service Bus Topics must utilize strict SQL Filters on Subscriptions. 
+- Sub1 (Finance Processing): Must filter messages using user properties where `Department = 'Finance'`.
+- Sub2 (Logistics Routing): Must filter messages where `Region = 'EMEA'` and `Priority = 'High'`.
+- Sub3 (Audit Trail): This subscription must have a TrueFilter to catch all incoming messages for compliance archival.
+
+2. Consistency Levels for Cosmos DB:
+For global retail applications, Session consistency must be used for user profile sessions to ensure read-your-writes guarantees. Strong consistency is strictly restricted to financial ledger transactions due to its high latency overhead. Bounded staleness may be utilized for read-heavy product catalogs.
